@@ -6,7 +6,7 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/anggyputra/go-class/internal/model"
+	"github.com/naxgari/Konveksi_Mitra_Jaya/internal/model"
 )
 
 type PeriodeGajiRepo struct {

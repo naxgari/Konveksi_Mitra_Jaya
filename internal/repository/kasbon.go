@@ -8,7 +8,7 @@ import (
 	"math/big"
 	"time"
 
-	"github.com/anggyputra/go-class/internal/model"
+	"github.com/naxgari/Konveksi_Mitra_Jaya/internal/model"
 	"github.com/go-sql-driver/mysql"
 )
 

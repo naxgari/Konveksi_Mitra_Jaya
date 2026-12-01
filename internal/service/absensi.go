@@ -7,8 +7,8 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"github.com/anggyputra/go-class/internal/model"
-	"github.com/anggyputra/go-class/internal/repository"
+	"github.com/naxgari/Konveksi_Mitra_Jaya/internal/model"
+	"github.com/naxgari/Konveksi_Mitra_Jaya/internal/repository"
 )
 
 type AbsensiService struct{ Repo *repository.AbsensiRepo }

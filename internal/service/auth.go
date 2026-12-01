@@ -14,8 +14,8 @@ import (
 
 	"golang.org/x/crypto/bcrypt"
 
-	"github.com/anggyputra/go-class/internal/model"
-	"github.com/anggyputra/go-class/internal/repository"
+	"github.com/naxgari/Konveksi_Mitra_Jaya/internal/model"
+	"github.com/naxgari/Konveksi_Mitra_Jaya/internal/repository"
 )
 
 const DurasiSesiLogin = 24 * time.Hour
@@ -179,7 +179,7 @@ func (s *AuthService) SeedPenggunaAwal(ctx context.Context) {
 	}{
 		{
 			Username:    "admin",
-			NamaLengkap: "Muhammad Naufal A. (Admin Penggajian)",
+			NamaLengkap: "Muhammad Naufal Alghifari (Admin Penggajian)",
 			Password:    "password123",
 			Peran:       model.PeranAdmin,
 		},

@@ -11,7 +11,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/anggyputra/go-class/internal/model"
+	"github.com/naxgari/Konveksi_Mitra_Jaya/internal/model"
 )
 
 // =====================================================
@@ -164,13 +164,9 @@ func NewRenderer() *Renderer {
 	// Template wajib aplikasi.
 	halamanWajib := []string{
 		"home.html",
-		"modul.html",
 		"profil.html",
 		"auth/login.html",
 		"auth/register.html",
-		"produk/list.html",
-		"produk/form.html",
-		"produk/detail.html",
 	}
 
 	// Template modul anggota tim.

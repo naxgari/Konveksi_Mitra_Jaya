@@ -6,9 +6,9 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/anggyputra/go-class/internal/middleware"
-	"github.com/anggyputra/go-class/internal/model"
-	"github.com/anggyputra/go-class/internal/service"
+	"github.com/naxgari/Konveksi_Mitra_Jaya/internal/middleware"
+	"github.com/naxgari/Konveksi_Mitra_Jaya/internal/model"
+	"github.com/naxgari/Konveksi_Mitra_Jaya/internal/service"
 )
 
 type LoginPageData struct {

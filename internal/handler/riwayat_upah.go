@@ -7,8 +7,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/anggyputra/go-class/internal/model"
-	"github.com/anggyputra/go-class/internal/service"
+	"github.com/naxgari/Konveksi_Mitra_Jaya/internal/model"
+	"github.com/naxgari/Konveksi_Mitra_Jaya/internal/service"
 )
 
 // RiwayatUpahPage berisi data halaman daftar riwayat upah.

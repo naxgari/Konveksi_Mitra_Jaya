@@ -6,8 +6,8 @@ import (
 	"net/http"
 	"strconv"
 
-	"github.com/anggyputra/go-class/internal/model"
-	"github.com/anggyputra/go-class/internal/service"
+	"github.com/naxgari/Konveksi_Mitra_Jaya/internal/model"
+	"github.com/naxgari/Konveksi_Mitra_Jaya/internal/service"
 )
 
 func idDariPath(w http.ResponseWriter, r *http.Request) (int, bool) {

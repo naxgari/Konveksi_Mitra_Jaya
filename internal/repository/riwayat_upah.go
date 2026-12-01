@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/anggyputra/go-class/internal/model"
+	"github.com/naxgari/Konveksi_Mitra_Jaya/internal/model"
 )
 
 // RiwayatUpahRepo menangani akses data riwayat upah.

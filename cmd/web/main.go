@@ -9,12 +9,12 @@ import (
 
 	mysqldriver "github.com/go-sql-driver/mysql"
 
-	"github.com/anggyputra/go-class/internal/config"
-	"github.com/anggyputra/go-class/internal/handler"
-	"github.com/anggyputra/go-class/internal/middleware"
-	"github.com/anggyputra/go-class/internal/model"
-	"github.com/anggyputra/go-class/internal/repository"
-	"github.com/anggyputra/go-class/internal/service"
+	"github.com/naxgari/Konveksi_Mitra_Jaya/internal/config"
+	"github.com/naxgari/Konveksi_Mitra_Jaya/internal/handler"
+	"github.com/naxgari/Konveksi_Mitra_Jaya/internal/middleware"
+	"github.com/naxgari/Konveksi_Mitra_Jaya/internal/model"
+	"github.com/naxgari/Konveksi_Mitra_Jaya/internal/repository"
+	"github.com/naxgari/Konveksi_Mitra_Jaya/internal/service"
 )
 
 func main() {
